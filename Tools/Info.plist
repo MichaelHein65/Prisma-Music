@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Prisma</string>
+<key>CFBundleIdentifier</key><string>de.michaelhein.PrismaMusic</string>
+<key>CFBundleExecutable</key><string>Prisma</string>
+<key>CFBundleIconFile</key><string>Prisma</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>2.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>de</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+</dict></plist>
